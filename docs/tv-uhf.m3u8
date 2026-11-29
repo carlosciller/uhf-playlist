@@ -3,22 +3,22 @@
 https://rtvelivestream.rtve.es/rtvesec/la1/la1_main_dvr.m3u8
 #EXTINF:-1 tvg-id="La2.TV" tvg-logo="https://carlosciller.github.io/uhf-playlist/logos/la2-tv-ee55afd6.png" group-title="General" tvg-name="La 2",La 2
 https://rtvelivestream.rtve.es/rtvesec/la2/la2_main_dvr.m3u8
-#EXTINF:-1 tvg-id="ElToroTV.TV" tvg-logo="https://carlosciller.github.io/uhf-playlist/logos/eltorotv-tv-ccb64f8f.png" group-title="General" tvg-name="El Toro TV",El Toro TV
-https://streaming-1.eltorotv.com/lb0/eltorotv-streaming-web/index.m3u8
-#EXTINF:-1 tvg-id="13.TV" tvg-logo="https://carlosciller.github.io/uhf-playlist/logos/13-tv-e1f6008c.webp" group-title="General" tvg-name="TRECE",TRECE
-https://play.cdn.enetres.net/091DB7AFBD77442B9BA2F141DCC182F5021/021/playlist.m3u8
 #EXTINF:-1 tvg-id="Squirrel.TV" tvg-logo="https://carlosciller.github.io/uhf-playlist/logos/squirrel-tv-97a9023e.png" group-title="General" tvg-name="Squirrel",Squirrel
 https://squirrel.cdn.plenitas.pro/squirrel-es/hls/master.m3u8
 #EXTINF:-1 tvg-id="Squirrel2.TV" tvg-logo="https://carlosciller.github.io/uhf-playlist/logos/squirrel2-tv-4ec92ee8.png" group-title="General" tvg-name="Squirrel2",Squirrel2
 https://squirrel.cdn.plenitas.pro/squirreldos/hls/master.m3u8
 #EXTINF:-1 tvg-id="BOM.TV" tvg-logo="https://carlosciller.github.io/uhf-playlist/logos/bom-tv-c66b494c.webp" group-title="General" tvg-name="BOM Cine",BOM Cine
 https://squirrel.cdn.plenitas.pro/bomcine/hls/master.m3u8
+#EXTINF:-1 tvg-id="ElToroTV.TV" tvg-logo="https://carlosciller.github.io/uhf-playlist/logos/eltorotv-tv-ccb64f8f.png" group-title="General" tvg-name="El Toro TV",El Toro TV
+https://streaming-1.eltorotv.com/lb0/eltorotv-streaming-web/index.m3u8
+#EXTINF:-1 tvg-id="13.TV" tvg-logo="https://carlosciller.github.io/uhf-playlist/logos/13-tv-e1f6008c.webp" group-title="General" tvg-name="TRECE",TRECE
+https://play.cdn.enetres.net/091DB7AFBD77442B9BA2F141DCC182F5021/021/playlist.m3u8
 #EXTINF:-1 tvg-id="RNE.TV" tvg-logo="https://carlosciller.github.io/uhf-playlist/logos/rne-tv-07103827.png" group-title="General" tvg-name="RNE Accesible",RNE Accesible
 https://ztnr.rtve.es/ztnr/6688753.m3u8
 #EXTINF:-1 tvg-id="24Horas.TV" tvg-logo="https://carlosciller.github.io/uhf-playlist/logos/24horas-tv-61fcf34e.png" group-title="News" tvg-name="24h",24h
 https://ztnr.rtve.es/ztnr/1694255.m3u8
 #EXTINF:-1 tvg-id="Euronews.TV" tvg-logo="https://carlosciller.github.io/uhf-playlist/logos/euronews-tv-9304f46a.png" group-title="News" tvg-name="Euronews",Euronews
-https://euronews-live-spa-es.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6571/bitok/eyJzdGlkIjoiMDA0YjY0NTMtYjY2MC00ZTZkLTlkNzEtMTk3YTM3ZDZhZWIxIiwibWt0IjoiZXMiLCJjaCI6NjU3MSwicHRmIjoxfQ==/26034/euronews-es.m3u8
+https://69c8e7fb.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/WGlhb21pLWV1X0V1cm9uZXdzU3BhbmlzaF9ITFM/playlist.m3u8
 #EXTINF:-1 tvg-id="324.TV" tvg-logo="https://carlosciller.github.io/uhf-playlist/logos/324-tv-e5a4a918.svg" group-title="News" tvg-name="3CatInfo",3CatInfo GEO CAT
 https://directes-tv-cat.3catdirectes.cat/live-content/canal324-hls/master.m3u8
 #EXTINF:-1 tvg-id="RNE_Radio5.TV" tvg-logo="https://carlosciller.github.io/uhf-playlist/logos/rne-radio5-tv-0b87fa74.jpg" group-title="News" tvg-name="Radio 5",Radio 5
@@ -225,7 +225,7 @@ https://streaming004.gestec-video.com/hls/MIJAS.m3u8
 #EXTINF:-1 tvg-id="PTV_Granada.TV" tvg-logo="https://carlosciller.github.io/uhf-playlist/logos/ptv-granada-tv-b61941a9.png" group-title="Andalusia" tvg-name="PTV Granada",PTV Granada
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
 https://streamer.zapitv.com/PTV-granada/index.m3u8
-#EXTINF:-1 tvg-logo="https://carlosciller.github.io/uhf-playlist/logos/ptv-cordoba-4e562102.png" group-title="Andalusia" tvg-name="PTV Córdoba",PTV Córdoba
+#EXTINF:-1 tvg-id="PTV_Cordoba.TV" tvg-logo="https://carlosciller.github.io/uhf-playlist/logos/ptv-cordoba-tv-3d036136.png" group-title="Andalusia" tvg-name="PTV Córdoba",PTV Córdoba
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
 https://streamer.zapitv.com/PTV_CORDOBA/index.m3u8
 #EXTINF:-1 tvg-id="CanalCoin.TV" tvg-logo="https://carlosciller.github.io/uhf-playlist/logos/canalcoin-tv-1390b73e.jpg" group-title="Andalusia" tvg-name="Canal Coín",Canal Coín
@@ -396,7 +396,7 @@ https://ingest1-video.streaming-pro.com/canaltaronja/anoia/playlist.m3u8
 https://ingest2-video.streaming-pro.com/votv/streaming_web/playlist.m3u8
 #EXTINF:-1 tvg-id="Xarxa_Canal_10_Emporda.TV" tvg-logo="https://carlosciller.github.io/uhf-playlist/logos/xarxa-canal-10-emporda-tv-f0f44b5c.png" group-title="Catalonia" tvg-name="Canal 10 Empordà",Canal 10 Empordà
 https://ventdelnord.tv:8080/escala/directe.m3u8
-#EXTINF:-1 tvg-logo="https://carlosciller.github.io/uhf-playlist/logos/canal-taronja-osona-i-moianes-6dba45e0.png" group-title="Catalonia" tvg-name="Canal Taronja Osona i Moianés",Canal Taronja Osona i Moianés
+#EXTINF:-1 tvg-logo="https://carlosciller.github.io/uhf-playlist/logos/canal-taronja-osona-i-moianes-67c44674.png" group-title="Catalonia" tvg-name="Canal Taronja Osona i Moianès",Canal Taronja Osona i Moianès
 https://ingest1-video.streaming-pro.com/canaltaronja/osona/playlist.m3u8
 #EXTINF:-1 tvg-id="Xarxa_Televisio_BDN.TV" tvg-logo="https://carlosciller.github.io/uhf-playlist/logos/xarxa-televisio-bdn-tv-92924ee6.jpg" group-title="Catalonia" tvg-name="BDN Badalona TV",BDN Badalona TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 CrKey/1.44.191160
@@ -897,7 +897,7 @@ https://abr.de1se01.v2beat.live/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://carlosciller.github.io/uhf-playlist/logos/ecclesia-cope-espana-ee25bd79.png" group-title="Religious" tvg-name="Ecclesia COPE España",Ecclesia COPE España
 https://cope-religion-video.flumotion.com/playlist.m3u8
 #EXTINF:-1 tvg-id="Solidaria.TV" tvg-logo="https://carlosciller.github.io/uhf-playlist/logos/solidaria-tv-764b6e24.png" group-title="Religious" tvg-name="Solidaria TV",Solidaria TV
-https://canadaremar2.todostreaming.es/live/solidariatv-webhd.m3u8
+https://stream.visual777.com/hls/out_2000/index.m3u8
 #EXTINF:-1 tvg-logo="https://carlosciller.github.io/uhf-playlist/logos/rtv-vida-espana-ab40a53e.jpg" group-title="Religious" tvg-name="RTV Vida España",RTV Vida España
 https://vidartv2.todostreaming.es/live/radiovida-emisiontvhd.m3u8
 #EXTINF:-1 tvg-logo="https://carlosciller.github.io/uhf-playlist/logos/rtv-diocesana-toledo-espana-4ccc3bf5.jpg" group-title="Religious" tvg-name="RTV Diocesana Toledo España",RTV Diocesana Toledo España
