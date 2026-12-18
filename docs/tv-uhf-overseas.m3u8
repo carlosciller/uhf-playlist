@@ -21,7 +21,7 @@ https://ztnr.rtve.es/ztnr/1694255.m3u8
 https://69c8e7fb.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/WGlhb21pLWV1X0V1cm9uZXdzU3BhbmlzaF9ITFM/playlist.m3u8
 #EXTINF:-1 tvg-id="324.TV" tvg-logo="https://carlosciller.github.io/uhf-playlist/logos/324-tv-e5a4a918.svg" group-title="News" tvg-name="3CatInfo",3CatInfo GEO CAT
 https://directes-tv-cat.3catdirectes.cat/live-content/canal324-hls/master.m3u8
-#EXTINF:-1 tvg-id="RNE_Radio5.TV" tvg-logo="https://carlosciller.github.io/uhf-playlist/logos/rne-radio5-tv-0b87fa74.jpg" group-title="News" tvg-name="Radio 5",Radio 5
+#EXTINF:-1 tvg-id="RNE_Radio5.TV" tvg-logo="https://carlosciller.github.io/uhf-playlist/logos/rne-radio5-tv-0b87fa74.jpg" group-title="News" tvg-name="Radio 5 RNE",Radio 5 RNE
 https://ztnr.rtve.es/ztnr/6982917.m3u8
 #EXTINF:-1 tvg-id="ElPais.TV" tvg-logo="https://carlosciller.github.io/uhf-playlist/logos/elpais-tv-3112df6f.png" group-title="News" tvg-name="El País",El País
 https://d2epgk1fomaa1g.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-9n8y4tw0bk3an/live/fast-channel-el-pais/fast-channel-el-pais.m3u8
@@ -82,6 +82,8 @@ https://ztnr.rtve.es/ztnr/16656232.m3u8
 https://ztnr.rtve.es/ztnr/16862827.m3u8
 #EXTINF:-1 tvg-id="RTVE_PopUp2.TV" tvg-logo="https://carlosciller.github.io/uhf-playlist/logos/rtve-popup2-tv-1a0afac6.png" group-title="Event Channels" tvg-name="RTVE 70 años (RTVE)",RTVE 70 años (RTVE)
 https://ztnr.rtve.es/ztnr/17232941.m3u8
+#EXTINF:-1 tvg-id="RTVE_PopUp3.TV" tvg-logo="https://carlosciller.github.io/uhf-playlist/logos/rtve-popup3-tv-bc28f0eb.png" group-title="Event Channels" tvg-name="RTVE Navidad (RTVE)",RTVE Navidad (RTVE)
+https://ztnr.rtve.es/ztnr/16838746.m3u8
 #EXTINF:-1 tvg-logo="https://carlosciller.github.io/uhf-playlist/logos/canal-parlamento-5a7a29ae.png" group-title="Event Channels" tvg-name="Canal Parlamento",Canal Parlamento
 https://congresodirecto.akamaized.net/hls/live/2037973/canalparlamento/master.m3u8
 #EXTINF:-1 tvg-logo="https://carlosciller.github.io/uhf-playlist/logos/congreso-de-los-diputados-6da5dc71.png" group-title="Event Channels" tvg-name="Congreso de los Diputados",Congreso de los Diputados
@@ -150,7 +152,7 @@ https://5f71743aa95e4.streamlock.net:1936/Teleonuba/endirecto/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://carlosciller.github.io/uhf-playlist/logos/101tv-sevilla-e14aad50.png" group-title="Andalusia" tvg-name="101TV Sevilla",101TV Sevilla
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 CrKey/1.44.191160
 #EXTVLCOPT:http-referrer=https://player.instantvideocloud.net/
-https://liveingesta360.cdnmedia.tv/101televisionlive/smil:sevillaott.smil/playlist.m3u8
+https://liveingesta318.cdnmedia.tv/101televisionlive/smil:sevillaott.smil/playlist.m3u8?DVR
 #EXTINF:-1 tvg-logo="https://carlosciller.github.io/uhf-playlist/logos/101tv-sevilla-cofrade-b0c82a86.jpg" group-title="Andalusia" tvg-name="101TV Sevilla Cofrade",101TV Sevilla Cofrade
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 CrKey/1.44.191160
 #EXTVLCOPT:http-referrer=https://player.instantvideocloud.net/
@@ -179,10 +181,6 @@ https://canalmalaga-tv-live.flumotion.com/playlist.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 CrKey/1.44.191160
 #EXTVLCOPT:http-referrer=https://player.instantvideocloud.net/
 https://liveingesta318.cdnmedia.tv/101weblive/smil:antequera.smil/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://carlosciller.github.io/uhf-playlist/logos/101tv-cadiz-39346656.png" group-title="Andalusia" tvg-name="101TV Cádiz",101TV Cádiz
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 CrKey/1.44.191160
-#EXTVLCOPT:http-referrer=https://player.instantvideocloud.net/
-https://liveingesta318.cdnmedia.tv/101weblive/smil:CADIZ.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://carlosciller.github.io/uhf-playlist/logos/101tv-costa-del-sol-c72691d1.jpg" group-title="Andalusia" tvg-name="101TV Costa del Sol",101TV Costa del Sol
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 CrKey/1.44.191160
 #EXTVLCOPT:http-referrer=https://player.instantvideocloud.net/
@@ -266,7 +264,7 @@ https://k20.usastreams.com:8081/tenerifeplus/index.m3u8
 #EXTINF:-1 tvg-id="AtlánticoTV.TV" tvg-logo="https://carlosciller.github.io/uhf-playlist/logos/atlanticotv-tv-43b84813.png" group-title="Canary Islands" tvg-name="Atlántico Televisión",Atlántico Televisión
 https://live.atlanticotelevision.com/hls/hi/index.m3u8
 #EXTINF:-1 tvg-logo="https://carlosciller.github.io/uhf-playlist/logos/lancelot-tv-d5bf191b.png" group-title="Canary Islands" tvg-name="Lancelot TV",Lancelot TV
-https://5c0956165db0b.streamlock.net:8090/directo/_definst_/lancelot.television/master.m3u8
+https://live.lancelot.tv/directo/lancelot.television/1_2/index.m3u8
 #EXTINF:-1 tvg-logo="https://carlosciller.github.io/uhf-playlist/logos/nortevision-8b644035.png" group-title="Canary Islands" tvg-name="NORTEvisión",NORTEvisión
 http://amaru.dyndns.org:8870/0.m3u8
 #EXTINF:-1 tvg-logo="https://carlosciller.github.io/uhf-playlist/logos/ahora-tv-0e63813e.png" group-title="Canary Islands" tvg-name="Ahora TV",Ahora TV
@@ -348,7 +346,7 @@ https://rtvelivestream.rtve.es/rtvesec/cat/la1_cat_main_dvr.m3u8
 https://rtvelivestream.rtve.es/rtvesec/cat/la2_cat_main_dvr.m3u8
 #EXTINF:-1 tvg-id="24H_CAT.TV" tvg-logo="https://carlosciller.github.io/uhf-playlist/logos/24h-cat-tv-4a9cd9d9.jpg" group-title="Catalonia" tvg-name="24h Catalunya",24h Catalunya
 https://ztnr.rtve.es/ztnr/4952053.m3u8
-#EXTINF:-1 tvg-id="RNE_Radio4.TV" tvg-logo="https://carlosciller.github.io/uhf-playlist/logos/rne-radio4-tv-7d839f5a.jpg" group-title="Catalonia" tvg-name="Ràdio 4",Ràdio 4
+#EXTINF:-1 tvg-id="RNE_Radio4.TV" tvg-logo="https://carlosciller.github.io/uhf-playlist/logos/rne-radio4-tv-7d839f5a.jpg" group-title="Catalonia" tvg-name="Ràdio 4 RNE",Ràdio 4 RNE
 https://ztnr.rtve.es/ztnr/6982935.m3u8
 #EXTINF:-1 tvg-id="BonDiaTV_CAT.TV" tvg-logo="https://carlosciller.github.io/uhf-playlist/logos/bondiatv-cat-tv-44a251a4.png" group-title="Catalonia" tvg-name="Bon Dia TV",Bon Dia TV GEO CAT
 https://directes-tv-cat.3catdirectes.cat/live-content/bondia-hls/master.m3u8
@@ -795,7 +793,7 @@ https://2d006483e2aa43fe812f7b464cb2916d.mediatailor.us-east-1.amazonaws.com/v1/
 https://stream1.sersat.com/hls/garagetv.m3u8
 #EXTINF:-1 tvg-logo="https://carlosciller.github.io/uhf-playlist/logos/morethansports-tv-c1cc35de.png" group-title="International Sports" tvg-name="MoreThanSports TV",MoreThanSports TV
 https://mts1.iptv-playoutcenter.de/mts/mts-web/playlist.m3u8
-#EXTINF:-1 tvg-id="RNE_Radio3.TV" tvg-logo="https://carlosciller.github.io/uhf-playlist/logos/rne-radio3-tv-20d5c037.webp" group-title="Music" tvg-name="Radio 3 España",Radio 3 España
+#EXTINF:-1 tvg-id="RNE_Radio3.TV" tvg-logo="https://carlosciller.github.io/uhf-playlist/logos/rne-radio3-tv-20d5c037.webp" group-title="Music" tvg-name="Radio 3 RNE España",Radio 3 RNE España
 https://ztnr.rtve.es/ztnr/6982918.m3u8
 #EXTINF:-1 tvg-id="SolMusica.TV" tvg-logo="https://carlosciller.github.io/uhf-playlist/logos/solmusica-tv-0e627f05.png" group-title="Music" tvg-name="Sol Música España",Sol Música España
 https://d2glyu450vvghm.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-21u4g5cjglv02/sm.m3u8
