@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-27T11:48:18.308826+00:00",
+  "checked_at": "2026-12-28T14:17:26.128009+00:00",
   "policy": "original source order, one source per channel; no quality priority or build-network reachability filter",
   "network_tested": false,
   "selected_urls": [
