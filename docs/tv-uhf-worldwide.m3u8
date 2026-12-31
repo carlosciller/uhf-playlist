@@ -84,6 +84,8 @@ https://ztnr.rtve.es/ztnr/16862827.m3u8
 https://ztnr.rtve.es/ztnr/17232941.m3u8
 #EXTINF:-1 tvg-id="RTVE_PopUp3.TV" tvg-logo="https://carlosciller.github.io/uhf-playlist/logos/rtve-popup3-tv-bc28f0eb.png" group-title="Event Channels" tvg-name="RTVE Navidad (RTVE)",RTVE Navidad (RTVE)
 https://ztnr.rtve.es/ztnr/16838746.m3u8
+#EXTINF:-1 tvg-id="RTVE_PopUp4.TV" tvg-logo="https://carlosciller.github.io/uhf-playlist/logos/rtve-popup4-tv-09f6e0d4.png" group-title="Event Channels" tvg-name="José Mota (RTVE)",José Mota (RTVE)
+https://ztnr.rtve.es/ztnr/16464384.m3u8
 #EXTINF:-1 tvg-logo="https://carlosciller.github.io/uhf-playlist/logos/canal-parlamento-5a7a29ae.png" group-title="Event Channels" tvg-name="Canal Parlamento",Canal Parlamento
 https://congresodirecto.akamaized.net/hls/live/2037973/canalparlamento/master.m3u8
 #EXTINF:-1 tvg-logo="https://carlosciller.github.io/uhf-playlist/logos/congreso-de-los-diputados-6da5dc71.png" group-title="Event Channels" tvg-name="Congreso de los Diputados",Congreso de los Diputados
@@ -460,7 +462,7 @@ https://videos.canal56.com/directe/stream/index.m3u8
 https://video.telesafor.com/hls/video.m3u8
 #EXTINF:-1 tvg-logo="https://carlosciller.github.io/uhf-playlist/logos/univers-tv-ae2b3baf.png" group-title="Valencian Community" tvg-name="Univers TV",Univers TV
 https://cloud2.streaminglivehd.com:1936/universfaller/universfaller/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://carlosciller.github.io/uhf-playlist/logos/tv-almassora-04757c7f.png" group-title="Valencian Community" tvg-name="TV Almassora",TV Almassora
+#EXTINF:-1 tvg-id="TVAlmassora.TV" tvg-logo="https://carlosciller.github.io/uhf-playlist/logos/tvalmassora-tv-e1ba988d.png" group-title="Valencian Community" tvg-name="TV Almassora",TV Almassora
 https://play.turesportmedia.com/hls/abr_tvalmassora/index.m3u8
 #EXTINF:-1 tvg-id="Punt3.TV" tvg-logo="https://carlosciller.github.io/uhf-playlist/logos/punt3-tv-341a85e4.png" group-title="Valencian Community" tvg-name="Punt 3 Vall Uixó",Punt 3 Vall Uixó
 https://bit.controlstreams.com:5443/LiveApp/streams/punt3.m3u8
@@ -874,7 +876,7 @@ https://copaco.desdeparaguay.net/venusmedia/venusmedia_alt/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://carlosciller.github.io/uhf-playlist/logos/la-mega-mundial-usa-012bedb3.png" group-title="Music" tvg-name="La Mega Mundial USA",La Mega Mundial USA
 https://server80.servistreaming.com:3477/stream/play.m3u8
 #EXTINF:-1 tvg-logo="https://carlosciller.github.io/uhf-playlist/logos/retro-plus-tv-chile-9e33606c.png" group-title="Music" tvg-name="Retro Plus TV Chile",Retro Plus TV Chile
-https://scl.edge.grupoz.cl/retroplustvuno/live/playlist.m3u8
+https://video06.logicahost.com.br/aretroplustv01/aretroplustv01/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://carlosciller.github.io/uhf-playlist/logos/portal-foxmix-chile-c66058a2.jpg" group-title="Music" tvg-name="Portal Foxmix Chile",Portal Foxmix Chile
 https://panel.tvstream.cl:1936/8040/8040/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://carlosciller.github.io/uhf-playlist/logos/30a-music-usa-99822d4a.png" group-title="Music" tvg-name="30A Music USA",30A Music USA EN
